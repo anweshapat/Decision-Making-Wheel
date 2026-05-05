@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Decision Maker Wheel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="panel panel--controls">
+      <div class="brand">
+        <h1>Decision Maker Wheel</h1>
+        <p>Quickly pick one choice from your list with a spin.</p>
+      </div>
+      <div class="input-row">
+        <label for="optionInput">Add an option</label>
+        <div class="input-group">
+          <input id="optionInput" type="text" placeholder="Pizza, Burger, Pasta" autocomplete="off" />
+          <button id="addOptionBtn" type="button">Add</button>
+        </div>
+      </div>
+      <div class="option-actions">
+        <button id="clearAllBtn" type="button" class="secondary">Clear all</button>
+      </div>
+      <div class="option-list-card">
+        <h2>Options</h2>
+        <ul id="optionList" class="option-list"></ul>
+      </div>
+      <div class="result-card">
+        <span class="result-label">Selected result</span>
+        <div id="resultText" class="result-text">Add options and spin the wheel</div>
+      </div>
+    </section>
+
+    <section class="panel panel--wheel">
+      <div class="wheel-stage">
+        <div class="pointer"></div>
+        <canvas id="wheelCanvas" width="520" height="520"></canvas>
+        <button id="spinBtn" class="spin-btn">Spin</button>
+      </div>
+      <div class="hint-text">Tap spin to choose randomly. The wheel uses fair random selection.</div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
